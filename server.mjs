@@ -8,7 +8,7 @@ import { adapters } from "./adapters/index.mjs";
 import { serveNetwork } from "./lib/network.mjs";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
-const appName = "Patchbay";
+const appName = "kimy-device-console";
 const configuredPort = process.env.DEVICE_CONSOLE_PORT ??
   process.env.PID_VISUALIZER_PORT ?? process.env.BLUETOOTH_CONSOLE_PORT;
 const defaultPort = 8765;
